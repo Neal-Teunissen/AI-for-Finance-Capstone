@@ -6,7 +6,12 @@ Under the SBA 7(a) programme a private lender makes the loan and the U.S. Small 
 
 ## How to run
 
-**Google Colab (one click).** Click the badge above, then *Runtime → Run all*. No uploads are needed: the notebook downloads the frozen data files from this repository. Run time is about 6 minutes on a 12-core laptop; Colab's free tier is slower.
+**Google Colab (one click).** Click the badge above, then *Runtime → Run all*. No uploads are needed: the notebook downloads the frozen data files from this repository.
+
+**Quick or full.** The first code cell has a drop-down menu, `RUN_MODE`:
+
+* **quick** (default, about 2 minutes on a 12-core laptop): reuses the search results of the full run (tuning grids, bootstrap draws, extra seeds and embargo tuning, read from `results.json`), fits only the chosen models and recomputes everything else. The results are identical to the full run.
+* **full** (about 4–6 minutes on a 12-core laptop, longer on Colab's free tier): runs every search from scratch.
 
 **Locally.**
 
